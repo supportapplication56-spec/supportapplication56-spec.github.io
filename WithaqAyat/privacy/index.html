@@ -208,7 +208,7 @@
       </p>
 
       <h3>1. البيانات التي نجمعها</h3>
-      <p><strong>لا نجمع أي بيانات شخصية إطلاقًا.</strong> كافة بياناتك داخل التطبيق — مثل سجل محفوظاتك، بطاقات التكرار المتباعد، خريطة الأخطاء، حلقات الصحبة، مواعيد التذكير المخصّصة، والمدينة المختارة لحساب مواقيت الصلاة — تُحفظ محليًا على جهازك فقط ولا تغادر جهازك أبدًا.</p>
+      <p><strong>لا نجمع أي بيانات شخصية إطلاقًا.</strong> كافة بياناتك داخل التطبيق — مثل سجل محفوظاتك، بطاقات التكرار المتباعد، خريطة الأخطاء، سجل محاسبة النفس على الصلوات الخمس، مواعيد التذكير المخصّصة، والمدينة المختارة لحساب مواقيت الصلاة — تُحفظ محليًا على جهازك فقط ولا تغادر جهازك أبدًا.</p>
 
       <h3>2. إذن الميكروفون ومحركا التسميع الصوتي</h3>
       <ul>
@@ -224,8 +224,8 @@
         جميع محركات التسميع الصوتي في التطبيق (سواء المحرك القرآني الأوفلاين أو محرك الجهاز عبر الإنترنت أو بدونه) هي أدوات تقنية مساعدة لتسهيل الحفظ وترتيب الآيات فقط، ولا تُغني إطلاقًا عن التلقي والمشافهة والعرض على شيخٍ أو معلّمٍ متقن لتصحيح كافة الأخطاء وضبط أحكام التجويد ومخارج الحروف والحركات وغريب القرآن. لمزيد من التفاصيل راجع <a href="../terms/#arabic">شروط الاستخدام وإخلاء المسؤولية</a>.
       </div>
 
-      <h3>3. إذن الإشعارات المحلية (تذكير الفجر والمواعيد المخصّصة)</h3>
-      <p>يُستخدم إذن الإشعارات (<code>POST_NOTIFICATIONS</code>) فقط لجدولة تنبيهات محلية على جهازك لتذكيرك بوقت الفجر (قبل الأذان أو عنده أو بعده) ومواعيد الحفظ والمراجعة التي تنشئها وتسميها بنفسك، ولا تمرّ هذه التنبيهات عبر أي خادم إشعارات خارجي، ويمكنك تعديلها أو حذفها في أي وقت.</p>
+      <h3>3. إذن الإشعارات المحلية (الأذان، الإشراق، شاشة القفل، والمواعيد المخصّصة)</h3>
+      <p>يُستخدم إذن الإشعارات (<code>POST_NOTIFICATIONS</code>) فقط لجدولة تنبيهات محلية على جهازك للأذان الكامل، وتنبيه صلاة الإشراق (الضحى) بعد الشروق بـ 15–20 دقيقة، وعرض مواقيت الصلاة بأولوية عالية وتحديثها تلقائيًا على شاشة القفل، ومواعيد الحفظ والمراجعة التي تنشئها بنفسك. لا تمرّ هذه التنبيهات عبر أي خادم خارجي، ويمكنك تعديلها أو إيقافها في أي وقت.</p>
 
       <h3>4. إذن الموقع الجغرافي التقريبي الاختياري (مواقيت الصلاة)</h3>
       <ul>
@@ -234,11 +234,11 @@
         <li>يمكنك دائمًا استخدام التطبيق كاملًا باختيار مدينتك يدويًا دون منح إذن الموقع نهائيًا.</li>
       </ul>
 
-      <h3>5. حلقات الصحبة بلا خوادم وإذن الإنترنت والتحميل الاختياري</h3>
-      <p>تعمل «حلقات الصحبة» (أصدقاء / عائلة / معلّم وطلاب) و«الخطط الموحّدة» عبر رموز نصية مشفّرة محليًا (<code>WC1-...</code> و<code>WP1-...</code> و<code>WA1-...</code>) تشاركها أنت باختيارك عبر تطبيقات المراسلة دون أي خادم وسيط أو حسابات. ويُستخدم إذن الإنترنت (<code>INTERNET</code>) اختياريًا فقط عند: (1) طلبك تحميل حزمة المحرك القرآني الأوفلاين (<code>FastConformer</code>) من GitHub Releases أو Hugging Face، أو (2) فتح الروابط القانونية، أو (3) استخدام محرك صوت نظام التشغيل إذا كان يعتمد على الاتصال.</p>
+      <h3>5. تلاوات القرّاء وحزم التسميع بدون إنترنت وإذن الإنترنت</h3>
+      <p>يعمل التطبيق كاملًا محليًا (بما في ذلك المصحف وأذكار الصباح والمساء ومحاسبة النفس على الصلوات ومواقيت الصلاة). ويُستخدم إذن الإنترنت (<code>INTERNET</code>) اختياريًا فقط عند: (1) طلبك تحميل حزمة التسميع بدون إنترنت (<code>FastConformer</code>) من GitHub Releases أو Hugging Face، أو (2) تشغيل أو تحميل تلاوات القرّاء الصوتية من <em>EveryAyah.com</em> للاستماع لها أوفلاين على جهازك، أو (3) فتح الروابط القانونية، أو (4) استخدام محرك صوت نظام التشغيل إذا كان يعتمد على الاتصال.</p>
 
-      <h3>6. خصوصية الأطفال وحذف البيانات بالكامل</h3>
-      <p>بما أن التطبيق لا يجمع أي بيانات شخصية من أي فئة عمرية فهو آمن تمامًا لجميع الأعمار والأسرة والأطفال. يمكنك حذف جميع بياناتك المحلية بالكامل بضغطة زر من داخل التطبيق عبر: <strong>الإعدادات ← مسح بيانات الحفظ المحلية</strong>، أو بإلغاء تثبيت التطبيق.</p>
+      <h3>6. قسم تحفيظ الأطفال وخصوصية الأطفال وحذف البيانات بالكامل</h3>
+      <p>يضم التطبيق قسمًا مخصّصًا لتحفيظ الأطفال بثلاث مراحل (الشيخ مع ترديد الأطفال، الشيخ المعلّم ثم الطفل، والتسميع الهادئ بإشراف الوالدين أو بصوت الطفل) مع بوابة حسابية للوالدين ونجوم تحفيزية تُحفظ محليًا فقط على الجهاز. وبما أن التطبيق لا يجمع أي بيانات شخصية ولا يعرض إعلانات فهو آمن تمامًا للأطفال والأسرة. يمكنك حذف جميع بياناتك المحلية بالكامل بضغطة زر من داخل التطبيق عبر: <strong>الإعدادات ← مسح بيانات الحفظ المحلية</strong>، أو بإلغاء تثبيت التطبيق.</p>
 
       <h3>7. التواصل معنا</h3>
       <p>لأي استفسار حول الخصوصية أو حقوق النشر أو الإبلاغ عن ملاحظة: <a href="mailto:supportapplication56@gmail.com">supportapplication56@gmail.com</a></p>
@@ -252,7 +252,7 @@
       </p>
 
       <h3>1. Information We Collect</h3>
-      <p><strong>We do not collect, store, or transmit any personal data.</strong> All app state — including your memorized Surahs list, Spaced Repetition cards, Mistake Heatmap entries, Hifz Circles, custom daily reminders, and selected city — stays strictly on your device using local storage.</p>
+      <p><strong>We do not collect, store, or transmit any personal data.</strong> All app state — including your memorized Surahs list, Spaced Repetition cards, Mistake Heatmap entries, private daily Prayer Self-Accountability logs, custom daily reminders, and selected city — stays strictly on your device using local storage.</p>
 
       <h3>2. Microphone &amp; Speech Recognition</h3>
       <ul>
@@ -268,8 +268,8 @@
         All voice recitation engines (both offline FastConformer and device/online speech) are strictly self-study memorization aids and NEVER replace a qualified Sheikh or Quran teacher for verifying Tajweed, Makharij, diacritics (Harakat), or rare Quranic words. See our <a href="../terms/#english">Terms of Use &amp; Full Liability Waiver</a>.
       </div>
 
-      <h3>3. Local Notifications (Fajr &amp; Custom Reminders)</h3>
-      <p>Optional notification permission (<code>POST_NOTIFICATIONS</code>) is used exclusively to schedule local on-device reminders for Fajr and your unlimited user-created memorization/review reminders. No push-notification server is used.</p>
+      <h3>3. Local Notifications (Adhan, Ishraq, Lock-Screen Bar &amp; Custom Reminders)</h3>
+      <p>Optional notification permission (<code>POST_NOTIFICATIONS</code>) is used exclusively to schedule local on-device Adhan alerts, Ishraq (Duha) alerts, an automatically refreshing silent lock-screen prayer bar, and your user-created memorization/review reminders. No push-notification server is used.</p>
 
       <h3>4. Optional Foreground-Only Coarse Location (Prayer Times)</h3>
       <ul>
@@ -278,11 +278,11 @@
         <li>You can always pick a city manually without granting location access.</li>
       </ul>
 
-      <h3>5. Serverless Circles, Optional Model Downloads &amp; Internet Permission</h3>
-      <p>Friends, Family, and Teacher-Students circles encode compact text payloads (<code>WC1-...</code>, <code>WP1-...</code>, <code>WA1-...</code>) shared strictly via your OS share sheet without any backend server. The <code>INTERNET</code> permission is used solely when: (1) you explicitly download the optional offline FastConformer ONNX pack from GitHub Releases or Hugging Face, (2) you open external policy/attribution URLs, or (3) your OS speech engine relies on connectivity.</p>
+      <h3>5. Optional Quran Audio &amp; Offline Voice Model Downloads</h3>
+      <p>All core features — including the Mushaf, Morning &amp; Evening Adhkar, private Prayer Accountability logs, and offline astronomical prayer times — run strictly on-device. The <code>INTERNET</code> permission is used solely when: (1) you explicitly download the optional offline FastConformer ONNX pack from GitHub Releases or Hugging Face, (2) you stream or download Ayah-by-Ayah Quran recitations from <em>EveryAyah.com</em> for offline playback on your device, (3) you open external policy/attribution URLs, or (4) your OS speech engine relies on connectivity.</p>
 
-      <h3>6. Children's Privacy &amp; Data Deletion (GDPR / CCPA / Google Play)</h3>
-      <p>Because zero personal data is collected or transmitted, WithaqAyat is safe for all ages and complies fully with GDPR, CCPA, COPPA, and Google Play Data Safety standards. Delete all local data anytime via <strong>Settings → Clear Local Memorization Data</strong> or by uninstalling the app.</p>
+      <h3>6. Kids Mode, Children's Privacy &amp; Data Deletion (GDPR / CCPA / Google Play)</h3>
+      <p>WithaqAyat includes a dedicated 3-stage Kids Memorization section with a simple arithmetic Parent Gate and strictly on-device star rewards. Because zero personal data is collected or transmitted and zero ads are shown, WithaqAyat is safe for children and all ages, complying fully with GDPR, CCPA, COPPA, and Google Play Data Safety standards. Delete all local data anytime via <strong>Settings → Clear Local Memorization Data</strong> or by uninstalling the app.</p>
 
       <h3>7. Contact</h3>
       <p>Questions or legal inquiries: <a href="mailto:supportapplication56@gmail.com">supportapplication56@gmail.com</a></p>
@@ -314,24 +314,23 @@
         </details>
 
         <details class="faq-item">
-          <summary>5. كيف تعمل «حلقات الصحبة» (أصدقاء / عائلة / معلّم وطلاب) وملخص اليوم للمجموعة بدون حسابات؟</summary>
-          <p>صُممت الحلقات للعمل بلا خوادم وبلا تسجيل دخول عبر رسائل واتساب أو تيليجرام العادية:<br />
-          • <strong>لمنشئ الحلقة:</strong> افتح تبويب «الصحبة» ← «الحلقات» ← «إنشاء حلقة» ← اختر النوع (أصدقاء أو عائلة لحفظ حر لكل شخص، أو معلّم وطلاب بنظام «مسار مستقل لكل طالب» أو «واجب موحّد للجميع» مع متابعة الدقة والأخطاء) ← أرسل رسالة الدعوة الجاهزة في مجموعتكم.<br />
-          • <strong>لمن وصلته الدعوة:</strong> انسخ رسالة الدعوة كاملة كما هي ← افتح «الصحبة» ← «الانضمام لحلقة» ← اضغط زر «لصق» ← اكتب اسمك واختر سورتك ثم اضغط «انضمام ومشاركة» وأرسل رسالة انضمامك في المجموعة.<br />
-          • <strong>ملخص اليوم للمجموعة (تذكير 8:00 م قابل للتعديل):</strong> في نهاية كل يوم يمكنك تحديث تقارير الأعضاء بلصق رسائلهم ثم الضغط على <strong>«ملخص اليوم للمجموعة»</strong> لتجهيز تقرير يومي منسّق بإنجاز كل عضو وسورته ودقته ومشاركته في قروب الحلقة بضغطة واحدة.<br />
-          • <strong>معنى الحروف الإنجليزية (WC1 / WP1):</strong> هي «رمز ربط تلقائي» مضغوط يقرؤه التطبيق وحده ليتعرّف على الحلقة وإنجاز الأعضاء دون الحاجة لخادم؛ لا تعدّله، فقط انسخ الرسالة كاملة.</p>
+          <summary>5. كيف أستخدم «محاسبة النفس على الصلوات» و«أذكار الصباح والمساء»؟</summary>
+          <p>افتح تبويب <strong>«الصلوات»</strong> في الشريط السفلي:<br />
+          • <strong>أذكار الصباح والمساء:</strong> تجد زرّين مخصّصين لأذكار الصباح والمساء فقط من الصحيحين والسنن مع عرض آية الكرسي والمعوّذات حرفيًا من المصحف الموثّق وعدّاد لمسي هادئ.<br />
+          • <strong>محاسبة النفس على الصلوات الخمس:</strong> سجّل صلواتك اليومية (أو ليوم أمس) بلمسة واحدة: <strong>في وقتها ✓</strong>، <strong>قضاء</strong>، أو <strong>فاتت</strong>، مع نسبة الالتزام خلال 7 أيام وأيام الثبات — وكلها محفوظة بخصوصية تامة على جهازك فقط.</p>
         </details>
 
         <details class="faq-item">
-          <summary>6. كيف أضبط أكثر من موعد تذكير يومي (مثل حفظ جديد، مراجعة يومية، مراجعة شاملة) وتنبيهات الصلوات الخمس بالأذان؟</summary>
-          <p><strong>مواعيد الحفظ والمراجعة:</strong> من تبويب <strong>«المراجعة»</strong> تجد بطاقة <strong>«مواعيد الحفظ والمراجعة»</strong> ← اضغط <strong>«إضافة موعد»</strong> لإنشاء العدد الذي تشاء من المواعيد اليومية بأسمائها وأوقاتها (مثل: حفظ جديد، مراجعة يومية، مراجعة شاملة).<br />
-          <strong>تنبيهات الصلوات والأذان:</strong> من تبويب <strong>«الصحبة» ← «الصلوات»</strong> يمكنك تفعيل أو إيقاف كل صلاة من الصلوات الخمس على حدة، وتشغيل أو إيقاف <strong>صوت الأذان الكامل</strong> (كما يمكنك إيقاف صوت الأذان مباشرة من <strong>الإعدادات</strong>).</p>
+          <summary>6. لماذا ينبّه التطبيق على صلاة الإشراق بعد الشروق بـ 15–20 دقيقة؟ وكيف أضبط شاشة القفل وتلاوة القرّاء؟</summary>
+          <p><strong>تنبيه الشروق وصلاة الإشراق:</strong> وقت طلوع الشمس (الشروق) هو نهاية وقت الفجر ووقت نهي عن النافلة، وتبدأ <strong>صلاة الإشراق (الضحى)</strong> بعد الشروق بنحو <strong>15–20 دقيقة</strong>؛ لذا يتيح التطبيق اختيار التنبيه بعد الشروق بـ 15 أو 20 دقيقة أو عند الشروق نفسه.<br />
+          <strong>مواقيت الصلاة والأذان وشاشة القفل:</strong> من تبويب <strong>«الصلوات»</strong> اضبط مدينتك ودقائق كل صلاة (مع تحوّل الظهر تلقائيًا للجمعة)، وفعّل <strong>عرض مواقيت الصلاة على شاشة القفل</strong> لتظهر بأولوية عالية وتتحدّث تلقائيًا مع كل صلاة دون فتح التطبيق. ويتوقف الأذان فورًا بضغط <strong>زر إطفاء الشاشة (Power)</strong> أو الصوت.<br />
+          <strong>تلاوة القرّاء والتحميل بدون إنترنت:</strong> من الصفحة الرئيسية اضغط <strong>«تلاوة القرّاء»</strong> لاختيار القارئ وتحديد نطاق الاستماع والتكرار، أو تحميل أي سورة أو جزء للاستماع بلا إنترنت.</p>
         </details>
 
         <details class="faq-item">
-          <summary>7. أين أجد «سجل محفوظاتي» و«الصفحات المُعلَّمة» (العلامات المرجعية)؟</summary>
-          <p>تظهر <strong>«سجل محفوظاتي»</strong> مباشرة في <strong>الصفحة الرئيسية</strong> وفي تبويب <strong>«المراجعة»</strong> لتحديد السور أو الأجزاء التي تحفظها (مع اختصارات سريعة لجزء عمّ وتبارك وقد سمع) والاختبار فيها عبر «أكمل من هنا».<br />
-          أما <strong>الصفحات المُعلَّمة (العلامات المرجعية)</strong> فتظهر فور تعليم أي صفحة في <strong>الصفحة الرئيسية</strong>، وفي تبويب <strong>«العلامات»</strong> داخل كلٍّ من فهرس المصحف والفهرس السريع أثناء القراءة، كما يمكنك تغيير خط المصحف في أي وقت من <strong>الإعدادات</strong>.</p>
+          <summary>7. أين أجد «سجل محفوظاتي» و«الصفحات المُعلَّمة»، وهل تطابق الصفحات مصحف المدينة (15 سطرًا)؟</summary>
+          <p>نعم! يعرض التطبيق جميع صفحات المصحف (604 صفحات) بتخطيط <strong>مصحف المدينة النبوية (15 سطرًا)</strong> بما فيها إطارا <strong>سورة الفاتحة وبداية سورة البقرة (8 أسطر)</strong> سواء في <strong>القراءة</strong> أو في <strong>التسميع</strong> مع إمكانية التكبير والتصغير بإصبعين، كما يمكنك التبديل إلى <strong>«العرض المرن المكبّر»</strong> من الإعدادات.<br />
+          وتظهر <strong>«سجل محفوظاتي»</strong> مباشرة في الصفحة الرئيسية وفي تبويب «المراجعة»، بينما تظهر <strong>الصفحات المُعلَّمة</strong> في الصفحة الرئيسية وفي تبويب «العلامات» داخل فهرس المصحف.</p>
         </details>
 
         <details class="faq-item">
@@ -345,8 +344,10 @@
         </details>
 
         <details class="faq-item">
-          <summary>10. كيف أحذف جميع بياناتي المحلية أو أتواصل معكم لاقتراح تحسين أو الإبلاغ عن مشكلة؟</summary>
-          <p>لحذف كافة بياناتك المحلية بالكامل، افتح <strong>الإعدادات ← مسح بيانات الحفظ المحلية</strong> أو ألغِ تثبيت التطبيق. ولأي اقتراح أو استفسار أو إبلاغ عن خطأ في العرض على جهازك، يسعدنا تواصلك عبر البريد الرسمي: <a href="mailto:supportapplication56@gmail.com">supportapplication56@gmail.com</a>.</p>
+          <summary>10. كيف يعمل قسم «تحفيظ الأطفال» وقسم «مقاطع الصلاة والتدبّر»؟</summary>
+          <p><strong>تحفيظ الأطفال (من الصفحة الرئيسية):</strong> مصمّم في 3 مراحل متدرّجة بدءًا بالفاتحة وجزء عمّ من الأقصر للأطول: (1) الاستماع والترديد مع الشيخ المنشاوي والأطفال، (2) القراءة بعد الشيخ الحصري المعلّم مع وقفة مخصّصة لدور الطفل، (3) التسميع المخفي اللطيف بدون أخطاء حمراء بل بنطق الكلمة المنسيّة صوتيًا، مع <strong>وضع إشراف الوالدين</strong> (زر «أحسنت ⭐» وزر «اسمع الكلمة 🔊») وزر «حفظ بلا نت» لكل سورة.<br />
+          <strong>مقاطع الصلاة والتدبّر (داخل فهرس المصحف):</strong> مقسّمة بوضوح بين السور المأثورة عن النبي ﷺ في الصلوات (بذكر مصدرها الحديثي) وبين مقاطع موضوعية مؤثّرة منضبطة بالوقف والابتداء مع المدة التقريبية وإمكانية فتحها مباشرة للقراءة أو التسميع.<br />
+          ولحذف بياناتك المحلية أو التواصل معنا: <strong>الإعدادات ← مسح بيانات الحفظ المحلية</strong> أو عبر البريد: <a href="mailto:supportapplication56@gmail.com">supportapplication56@gmail.com</a>.</p>
         </details>
       </div>
     </section>
